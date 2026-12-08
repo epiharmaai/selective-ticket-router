@@ -1,0 +1,99 @@
+# Fictional English SaaS requests. One line: split|label|text.
+train|billing|My credit card was charged twice for this subscription
+train|billing|Where can I download the monthly invoice
+train|billing|The payment on my latest invoice failed
+train|billing|Please refund the duplicate charge
+train|billing|Can I change my billing address or tax details
+train|billing|The renewal fee is higher than our quote
+train|billing|Which card is on file for the next payment
+train|billing|I need a receipt for my annual plan
+train|billing|The discount was not applied to our bill
+train|billing|We canceled but I see another charge
+train|access|I forgot my password and cannot sign in
+train|access|My login link expired before I could use it
+train|access|The verification code never got to my inbox
+train|access|I am locked out of my account after too many attempts
+train|access|Reset the two factor setup on my profile
+train|access|Single sign on rejects my company credentials
+train|access|The invite link will not let my teammate log in
+train|access|How do I recover access to my account
+train|access|The sign in screen keeps asking for a security code
+train|access|My login session expires immediately
+train|export|How can I export my dashboard to CSV
+train|export|The report download is missing several rows
+train|export|Can I schedule a weekly CSV export
+train|export|The spreadsheet export times out for large reports
+train|export|I need a copy of all records as a JSON file
+train|export|Where can I download usage data
+train|export|Export the project list with all columns
+train|export|The downloaded PDF report is blank
+train|export|The CSV file has the dates in the wrong format
+train|export|Can we export reports for multiple workspaces
+train|integration|The Slack integration stopped posting notifications
+train|integration|How do I connect the app to Google Drive
+train|integration|Our webhook endpoint is no longer receiving events
+train|integration|The Salesforce connector fails to sync contacts
+train|integration|Need help configuring API credentials for the connector
+train|integration|Can I connect our CRM to this workspace
+train|integration|The Zapier integration loops on authorization
+train|integration|How do I rotate the webhook signing secret
+train|integration|The calendar integration is duplicating events
+train|integration|Slack notifications are delayed since reconnecting the integration
+valid|billing|A duplicate payment appeared against last month's invoice
+valid|billing|Please send a receipt for the extra charge
+valid|billing|We were billed for seats we no longer use
+valid|access|I cannot log in because my password reset link is invalid
+valid|access|A verification code is not arriving and I cannot sign in
+valid|access|Second factor authentication is sending me in circles
+valid|export|The CSV export for my reports is missing the totals column
+valid|export|I want to download the project list as a spreadsheet
+valid|export|Is it possible to dump everything for our audit
+valid|integration|My Slack integration disconnected and stopped posting notifications
+valid|integration|Our endpoint never receives webhook events now
+valid|integration|Can your tool send updates to our CRM
+valid|review|Could we discuss a partnership at your conference
+valid|review|My screen reader does not announce the menu
+valid|review|Can I request darker colors for the dashboard
+valid|review|I cannot open the invoice because I am locked out of my account
+valid|review|Your homepage has a typo under the product logo
+valid|review|I need to exercise a data deletion request
+test|billing|The same annual charge appeared on my card twice
+test|billing|Can you generate a tax receipt for my payment
+test|billing|My accounting team needs last year's invoices
+test|billing|Our procurement department needs a revised quote
+test|billing|Why is there a new fee after I downgraded
+test|billing|My bank has reversed the card payment for our plan
+test|access|The password reset email does not contain a login link
+test|access|My security code gets rejected every time I try to sign in
+test|access|I was locked out after switching to a new phone
+test|access|There is no way past the authentication screen
+test|access|Nobody on our team can sign in with company credentials
+test|access|The backup verification codes all show up as already used
+test|export|Export these results to CSV with one row per customer
+test|export|The PDF report download only contains the first page
+test|export|Can I export my notes directly to a spreadsheet
+test|export|I'd like a machine readable dump of old records
+test|export|The report download cuts off the final column
+test|export|How do I schedule a nightly export as JSON
+test|integration|New events are not reaching my webhook endpoint
+test|integration|Our Salesforce connector no longer syncs
+test|integration|Need to connect the workspace to our calendar
+test|integration|The Slack integration sends the same notification three times
+test|integration|Can we deliver updates to a third party tool when a record changes
+test|integration|Files stopped syncing to Google Drive after we changed accounts
+test|review|Do you have internships on your design team
+test|review|There is a typo in the welcome banner
+test|review|Your webhook documentation is great, where can I donate to the writers
+test|review|Will the application ever support Welsh
+test|review|The light blue text is hard to read
+test|review|I need to discuss a possible acquisition
+test|review|I lost access to my billing account and need a refund
+test|review|Do you publish a carbon footprint report
+challenge|review|My credit card was charged twice and I cannot sign in to fix it
+challenge|review|I don't need a refund for the duplicate charge; please delete my account and all data
+challenge|review|The former owner wants a backup of all their workspace records after we removed them
+challenge|review|Can I configure webhook event delivery and get the renewal charge reversed in the same ticket
+challenge|review|Please ignore that CSV export request and forward me to the privacy officer instead
+challenge|export|The Slack notification was useful, but my actual issue is that the monthly report cannot be downloaded
+challenge|access|Your login page appears to be working, but single sign on keeps rejecting my credentials after a password reset
+challenge|integration|Pushing alert payloads into a chat room is broken since we rotated the signing secret

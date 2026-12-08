@@ -1,0 +1,120 @@
+{
+  "split_sizes": {
+    "train": 40,
+    "valid": 18,
+    "test": 32,
+    "challenge": 8
+  },
+  "validation_threshold": 0.7209286557440302,
+  "cost": {
+    "review": 1,
+    "misroute": 4
+  },
+  "valid": {
+    "always_route": {
+      "tickets": 18,
+      "routed": 18,
+      "reviewed": 0,
+      "misrouted": 7,
+      "coverage": 1.0,
+      "accuracy_if_routed": 0.6111111111111112,
+      "review_gold": 6,
+      "review_gold_misrouted": 6,
+      "total_cost": 28
+    },
+    "selective": {
+      "tickets": 18,
+      "routed": 6,
+      "reviewed": 12,
+      "misrouted": 0,
+      "coverage": 0.3333333333333333,
+      "accuracy_if_routed": 1.0,
+      "review_gold": 6,
+      "review_gold_misrouted": 0,
+      "total_cost": 12
+    },
+    "always_review": {
+      "tickets": 18,
+      "routed": 0,
+      "reviewed": 18,
+      "misrouted": 0,
+      "coverage": 0.0,
+      "accuracy_if_routed": null,
+      "review_gold": 6,
+      "review_gold_misrouted": 0,
+      "total_cost": 18
+    }
+  },
+  "test": {
+    "always_route": {
+      "tickets": 32,
+      "routed": 32,
+      "reviewed": 0,
+      "misrouted": 11,
+      "coverage": 1.0,
+      "accuracy_if_routed": 0.65625,
+      "review_gold": 8,
+      "review_gold_misrouted": 8,
+      "total_cost": 44
+    },
+    "selective": {
+      "tickets": 32,
+      "routed": 13,
+      "reviewed": 19,
+      "misrouted": 0,
+      "coverage": 0.40625,
+      "accuracy_if_routed": 1.0,
+      "review_gold": 8,
+      "review_gold_misrouted": 0,
+      "total_cost": 19
+    },
+    "always_review": {
+      "tickets": 32,
+      "routed": 0,
+      "reviewed": 32,
+      "misrouted": 0,
+      "coverage": 0.0,
+      "accuracy_if_routed": null,
+      "review_gold": 8,
+      "review_gold_misrouted": 0,
+      "total_cost": 32
+    }
+  },
+  "test_misroutes": [],
+  "challenge": {
+    "always_route": {
+      "tickets": 8,
+      "routed": 8,
+      "reviewed": 0,
+      "misrouted": 6,
+      "coverage": 1.0,
+      "accuracy_if_routed": 0.25,
+      "review_gold": 5,
+      "review_gold_misrouted": 5,
+      "total_cost": 24
+    },
+    "selective": {
+      "tickets": 8,
+      "routed": 1,
+      "reviewed": 7,
+      "misrouted": 0,
+      "coverage": 0.125,
+      "accuracy_if_routed": 1.0,
+      "review_gold": 5,
+      "review_gold_misrouted": 0,
+      "total_cost": 7
+    },
+    "always_review": {
+      "tickets": 8,
+      "routed": 0,
+      "reviewed": 8,
+      "misrouted": 0,
+      "coverage": 0.0,
+      "accuracy_if_routed": null,
+      "review_gold": 5,
+      "review_gold_misrouted": 0,
+      "total_cost": 8
+    }
+  },
+  "challenge_misroutes": []
+}
